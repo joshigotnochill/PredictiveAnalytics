@@ -1,6 +1,6 @@
-pandas
-numpy
-scikit-learn
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
 nltk
 spacy
 matplotlib
@@ -10,6 +10,6 @@ shap
 transformers
 torch
 jupyter
-streamlit
+streamlit==1.32.0
 textblob
-gensim
+gensim==4.3.2
